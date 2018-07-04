@@ -10,8 +10,6 @@
 
 * Sign Up / Sign In
      * Form
-     * Forgot Password Link
-     * Sign Up / Sign in Link
 
 ![](https://cl.ly/0L1z0t3R1J27/Login.png)
 
