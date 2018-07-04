@@ -30,7 +30,7 @@
 | Id | Integer | not null, unique |
 | Channel Name | String | not null, indexed |
 | Channel Info | String | --- |
-| server_id | integer | not null |
+| server_id | integer | not null, indexed |
 | created_at | Datetime | not null |
 | updated_at | Datetime | not null |
 
