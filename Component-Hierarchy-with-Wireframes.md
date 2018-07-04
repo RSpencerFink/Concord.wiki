@@ -23,6 +23,7 @@
      * Search Friends
      * Online Friends
      * News Stories
+     * Current User
 
 ![](https://cl.ly/210c0H2k2317/Home.png)
 
@@ -35,5 +36,6 @@
      * Chat Feed / Form
      * Server Member List
      * Search Members
+     * Current User
 
 ![](https://cl.ly/0u153p0p0X1G/Server%20Chat.png)
