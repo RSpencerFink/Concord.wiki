@@ -41,7 +41,6 @@
 | Id | Integer | not null, unique |
 | user_id | integer | not null, indexed |
 | channel_id | integer | not null, indexed|
-| server_id | integer | not null, indexed |
 | message | text | not null |
 | created_at | Datetime | not null |
 | updated_at | Datetime | not null |
