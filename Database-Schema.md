@@ -52,6 +52,18 @@
 | Id | Integer | not null, unique |
 | user_id | integer | not null, indexed |
 | server_id | integer | not null, indexed |
+| user_class_id | integer | not null, indexed |
+| created_at | Datetime | not null |
+| updated_at | Datetime | not null |
+
+### Server Heirarchy
+
+| Column Name | Data Type | Details |
+| --- | --- | --- |
+| Id | Integer | not null, unique |
+| class_id | integer | not null, indexed |
+| class_name | string | not null, indexed |
+| class_rank | integer | not null, indexed |
 | created_at | Datetime | not null |
 | updated_at | Datetime | not null |
 
