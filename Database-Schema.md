@@ -18,6 +18,7 @@
 | --- | --- | --- |
 | id | integer | not null, unique |
 | server_name | string | not null, indexed |
+| owner_id | integer | not null, indexed |
 | server_info | string | --- |
 | image_url | string | not null |
 | created_at | datetime | not null |
@@ -68,6 +69,7 @@
 
 ### Server Heirarchy
 Non MVP potential Bonus
+
 | Column Name | Data Type | Details |
 | --- | --- | --- |
 | id | integer | not null, unique |
