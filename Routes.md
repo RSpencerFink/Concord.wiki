@@ -29,8 +29,14 @@
 * PATCH /api/servers/:server_id/:channel_id/:message_id - Edit Chat Message
 * DELETE /api/servers/:server_id/:channel_id/:message_id - Delete Chat Message
 
-**Friends**
+## FRONTEND ROUTES
 
+* / - Home Page
+* /register - Register Page
+* /login - Login Page
+* /user_id - View User Profile
+* /server_id - Server's Default Page
+* /server_id/channel_id - Specified channel within a server
 
 
 
