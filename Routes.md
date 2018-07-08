@@ -23,11 +23,13 @@
 * GET /api/servers - Home Page
 * POST /api/servers - New Server
 * GET /api/servers/:server_id - Server Page
-* POST /api/servers/:server_id - New Channel
-* GET /api/servers/:server_id/:channel_id - Channel Page
-* POST /api/servers/:server_id/:channel_id - New Chat Message
-* PATCH /api/servers/:server_id/:channel_id/:message_id - Edit Chat Message
-* DELETE /api/servers/:server_id/:channel_id/:message_id - Delete Chat Message
+
+**Channel** 
+
+* POST /api/servers/:server_id/channel - New Channel
+* GET /api/servers/:server_id/channel/:channel_id - Channel Page
+* POST /api/servers/:server_id/channel/:channel_id - New Chat Message
+* DELETE /api/servers/:server_id/channel/:channel_id/message/:message_id - Delete Chat Message
 
 ## FRONTEND ROUTES
 
@@ -35,8 +37,8 @@
 * /register - Register Page
 * /login - Login Page
 * /user_id - View User Profile
-* /server_id - Server's Default Page
-* /server_id/channel_id - Specified channel within a server
+* /server/server_id - Server's Default Page
+* /server/server_id/channel/channel_id - Specified channel within a server
 
 
 
