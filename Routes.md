@@ -28,6 +28,9 @@
 
 * POST /api/servers/:server_id/channel - New Channel
 * GET /api/servers/:server_id/channel/:channel_id - Channel Page
+
+**Message**
+
 * POST /api/servers/:server_id/channel/:channel_id/messages - New Chat Message
 * DELETE /api/servers/:server_id/channel/:channel_id/messages/:message_id - Delete Chat Message
 
