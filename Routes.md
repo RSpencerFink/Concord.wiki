@@ -28,8 +28,8 @@
 
 * POST /api/servers/:server_id/channel - New Channel
 * GET /api/servers/:server_id/channel/:channel_id - Channel Page
-* POST /api/servers/:server_id/channel/:channel_id - New Chat Message
-* DELETE /api/servers/:server_id/channel/:channel_id/message/:message_id - Delete Chat Message
+* POST /api/servers/:server_id/channel/:channel_id/messages - New Chat Message
+* DELETE /api/servers/:server_id/channel/:channel_id/messages/:message_id - Delete Chat Message
 
 ## FRONTEND ROUTES
 
