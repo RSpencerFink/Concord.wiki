@@ -40,7 +40,7 @@
 | Column Name | Data Type | Details |
 | --- | --- | --- |
 | id | integer | not null, unique |
-| user_id | integer | not null, indexed |
+| author_id | integer | not null, indexed |
 | channel_id | integer | not null, indexed|
 | message | text | not null |
 | created_at | datetime | not null |
@@ -62,12 +62,13 @@
 | Column Name | Data Type | Details |
 | --- | --- | --- |
 | id | integer | not null, unique |
-| user_id | integer | not null, indexed |
-| friend_id | integer | not null, indexed |
+| requestor_id | integer | not null, indexed |
+| requested_id | integer | not null, indexed |
+| request_status | string | not null |
 | created_at | Datetime | not null |
 | updated_at | Datetime | not null |
 
-### Server Heirarchy
+### Server Hierarchy
 Non MVP potential Bonus
 
 | Column Name | Data Type | Details |
