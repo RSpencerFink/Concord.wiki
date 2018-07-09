@@ -30,7 +30,8 @@
            1: {
                id: 1,
                body: 'my first message',
-               authorId: 1
+               authorId: 1,
+               channelId: 3
            }
        }
 
