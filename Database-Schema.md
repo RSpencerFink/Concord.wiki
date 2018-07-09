@@ -53,7 +53,6 @@
 | id | integer | not null, unique |
 | user_id | integer | not null, indexed |
 | server_id | integer | not null, indexed |
-| user_class_id | integer | not null, indexed |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
@@ -62,20 +61,8 @@
 | Column Name | Data Type | Details |
 | --- | --- | --- |
 | id | integer | not null, unique |
-| requestor_id | integer | not null, indexed |
+| requester_id | integer | not null, indexed |
 | requested_id | integer | not null, indexed |
 | request_status | string | not null |
 | created_at | Datetime | not null |
 | updated_at | Datetime | not null |
-
-### Server Hierarchy
-Non MVP potential Bonus
-
-| Column Name | Data Type | Details |
-| --- | --- | --- |
-| id | integer | not null, unique |
-| class_id | integer | not null, indexed |
-| class_name | string | not null, indexed |
-| class_rank | integer | not null, indexed |
-| created_at | datetime | not null |
-| updated_at | datetime | not null |
