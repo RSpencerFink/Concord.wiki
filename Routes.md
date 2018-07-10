@@ -39,7 +39,6 @@
 * / - Home Page
 * /register - Register Page
 * /login - Login Page
-* /user_id - View User Profile
 * /server/server_id - Server's Default Page
 * /server/server_id/channel/channel_id - Specified channel within a server
 
